@@ -19,9 +19,9 @@
 
 Systems Engineer (UMSS, Bolivia) working remotely for clients in Germany. My work sits where development meets operations: I build **Angular** applications, customize **WordPress** platforms with **PHP and JavaScript**, and take care of **deployments, SSL, caching and incident response** on Linux servers. I use **AI coding agents** as part of a controlled, evidence-based workflow.
 
-- 🏢 **Currently:** Web Systems Engineer at **pirAMide Informatik GmbH** (Hamburg · remote, 2024 – present)
+- 🏢 **Experience:** Web Systems Engineer at **pirAMide Informatik GmbH** (Hamburg · remote, 2024 – 2026)
 - 🧪 **Research:** author of [Debugging for Instances (DFI)](https://github.com/OmarArgenes/debugging-for-instances), an evidence-based method for AI-assisted debugging ([DOI](https://doi.org/10.5281/zenodo.22986103))
-- 🌎 Cochabamba, Bolivia · UTC-4 · Spanish (native), English (B1)
+- 🌎 Cochabamba, Bolivia · UTC-4 · Spanish (native), English (B2)
 
 ---
 
