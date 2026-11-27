@@ -52,6 +52,14 @@ I have worked with Angular 17, 19 and 22 across company and personal projects.
 
 ---
 
+### 🧩 Public code: WordPress / PHP
+
+| Repository | What it shows |
+|---|---|
+| **[delivery-notes-for-woocommerce](https://github.com/OmarArgenes/delivery-notes-for-woocommerce)** | WooCommerce plugin: nonce-protected checkout field, HPOS-compatible order meta, admin and email output, read-only REST endpoint with capability check. WordPress Coding Standards and PHPUnit in GitHub Actions on PHP 8.1–8.3. |
+
+---
+
 ### 🏢 Current work at pirAMide Informatik
 
 > Source code for this work is private because it belongs to my employer and its clients.
